@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: exam-vault-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: APP_BUNDLE_ID
+        value: com.jianweiwu.examvault
+      - key: APP_APPLE_ID
+        value: "6784234333"
+      - key: APP_STORE_ENVIRONMENT
+        value: Production
+      - key: REQUIRE_SIGNED_APP_STORE_TRANSACTIONS
+        value: "true"
+      - key: APPLE_ROOT_CA_PATHS
+        value: /app/certs/apple/AppleRootCA-G2.cer,/app/certs/apple/AppleRootCA-G3.cer
+      - key: ADMIN_TOKEN
+        generateValue: true
