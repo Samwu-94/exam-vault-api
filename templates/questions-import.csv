@@ -1,0 +1,4 @@
+type,stem,optionA,optionB,optionC,optionD,correctAnswers,explanation,difficulty,section,knowledgePoint,sourceType,source,sourceReference
+单选题,填写原创题干,选项 A,选项 B,选项 C,选项 D,A,填写经过教研复核的解析,1,第一章 基础知识,核心概念,original,原创教研记录编号,internal://originality/batch-001
+多选题,填写原创多选题干,选项 A,选项 B,选项 C,选项 D,A|C,填写多选解析,2,第一章 基础知识,核心概念,original,原创教研记录编号,internal://originality/batch-001
+判断题,填写原创判断题干,正确,错误,,,A,填写判断题解析,1,第一章 基础知识,核心概念,original,原创教研记录编号,internal://originality/batch-001

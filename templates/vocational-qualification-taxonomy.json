@@ -1,0 +1,183 @@
+{
+  "version": "2026-06-26",
+  "policy": "taxonomy-and-source-plan-only; no official questions, competitor questions, training questions, book questions, or unexplained web questions included",
+  "freeTrialQuestionsPerBank": 20,
+  "defaultPracticeSetSize": 50,
+  "sourceRules": {
+    "allowed": [
+      "original-research",
+      "official-outline-for-knowledge-map",
+      "public-law-for-original-question",
+      "national-skill-standard-for-knowledge-map",
+      "explicit-commercial-license"
+    ],
+    "rejected": [
+      "official-real-exam-question",
+      "official-mock-paper-question",
+      "publisher-exercise",
+      "training-provider-bank",
+      "competitor-app-bank",
+      "unknown-source-pdf",
+      "forum-collected-question",
+      "noncommercial-license-content"
+    ]
+  },
+  "domains": [
+    {
+      "id": "professional-technical-qualification",
+      "name": "专业技术人员职业资格",
+      "groups": [
+        {
+          "id": "education-law-public",
+          "name": "教育、法律与公共服务",
+          "banks": [
+            {"id": "teacher-qualification", "name": "教师资格", "segments": ["幼儿", "小学", "初中", "高中", "中职", "面试结构化"]},
+            {"id": "legal-professional-qualification", "name": "法律职业资格", "segments": ["客观题卷一", "客观题卷二", "主观题基础", "民法", "刑法", "行政法", "商经法", "诉讼法"]},
+            {"id": "entrusted-notary-hk-macao", "name": "中国委托公证人资格（香港、澳门）", "segments": ["香港委托公证", "澳门委托公证", "涉外公证基础"]},
+            {"id": "social-worker", "name": "社会工作者职业资格", "segments": ["初级综合能力", "初级实务", "中级综合能力", "中级法规与政策", "高级实务"]},
+            {"id": "patent-agent", "name": "专利代理师", "segments": ["专利法律知识", "相关法律知识", "代理实务"]},
+            {"id": "auctioneer", "name": "拍卖师", "segments": ["拍卖法", "拍卖实务", "经济法律基础"]}
+          ]
+        },
+        {
+          "id": "finance-accounting-economics",
+          "name": "财会、金融、经济与统计",
+          "banks": [
+            {"id": "certified-public-accountant", "name": "注册会计师", "segments": ["会计", "审计", "财务成本管理", "税法", "经济法", "公司战略与风险管理"]},
+            {"id": "accounting-professional", "name": "会计专业技术资格", "segments": ["初级会计实务", "经济法基础", "中级会计实务", "财务管理", "中级经济法", "高级会计实务"]},
+            {"id": "asset-appraiser", "name": "资产评估师", "segments": ["资产评估基础", "资产评估相关知识", "资产评估实务一", "资产评估实务二"]},
+            {"id": "economics-professional", "name": "经济专业技术资格", "segments": ["经济基础", "工商管理", "金融", "人力资源", "财政税收", "建筑与房地产", "知识产权"]},
+            {"id": "auditing-professional", "name": "审计专业技术资格", "segments": ["审计理论", "审计实务", "审计法规"]},
+            {"id": "tax-agent", "name": "税务师", "segments": ["税法一", "税法二", "涉税服务实务", "涉税服务相关法律", "财务与会计"]},
+            {"id": "statistics-professional", "name": "统计专业技术资格", "segments": ["统计基础", "统计实务", "统计法"]},
+            {"id": "banking-professional", "name": "银行业专业人员职业资格", "segments": ["法律法规与综合能力", "个人理财", "风险管理", "公司信贷", "个人贷款", "银行管理"]},
+            {"id": "actuary", "name": "精算师", "segments": ["数学", "金融数学", "寿险精算", "非寿险精算", "风险管理"]},
+            {"id": "securities-futures-fund", "name": "证券期货基金业从业人员资格", "segments": ["证券", "基金", "期货", "投资顾问", "合规"]}
+          ]
+        },
+        {
+          "id": "construction-planning-realestate",
+          "name": "建筑、规划、工程与房地产",
+          "banks": [
+            {"id": "urban-rural-planner", "name": "注册城乡规划师", "segments": ["规划原理", "规划管理", "相关知识", "规划实务"]},
+            {"id": "registered-architect", "name": "注册建筑师", "segments": ["建筑设计", "场地设计", "建筑技术", "法规经济"]},
+            {"id": "supervision-engineer", "name": "监理工程师", "segments": ["合同管理", "目标控制", "法规", "案例"]},
+            {"id": "real-estate-appraiser", "name": "房地产估价师", "segments": ["估价原理", "制度政策", "估价实务", "案例"]},
+            {"id": "cost-engineer", "name": "造价工程师", "segments": ["造价管理", "工程计价", "土建计量", "安装计量", "案例"]},
+            {"id": "constructor", "name": "建造师", "segments": ["一级法规", "一级管理", "一级经济", "建筑工程", "市政工程", "机电工程", "二级法规", "二级管理"]},
+            {"id": "survey-design-engineer", "name": "勘察设计注册工程师", "segments": ["结构", "岩土", "水利水电", "港口与航道", "道路", "化工", "电气", "公用设备", "环保"]},
+            {"id": "real-estate-broker", "name": "房地产经纪专业人员职业资格", "segments": ["经纪制度", "业务操作", "职业导论"]},
+            {"id": "engineering-consulting-investment", "name": "工程咨询（投资）专业技术人员职业资格", "segments": ["宏观政策", "项目组织", "决策分析", "现代咨询方法"]},
+            {"id": "equipment-supervisor", "name": "设备监理师", "segments": ["设备工程监理基础", "合同管理", "质量控制", "投资控制", "进度控制"]}
+          ]
+        },
+        {
+          "id": "safety-environment-quality-special",
+          "name": "安全、环保、质量与特种设备",
+          "banks": [
+            {"id": "registered-safety-engineer", "name": "注册安全工程师", "segments": ["初级法规", "中级法规", "安全管理", "安全技术", "专业实务"]},
+            {"id": "fire-protection-engineer", "name": "注册消防工程师", "segments": ["技术实务", "综合能力", "案例分析"]},
+            {"id": "registered-metrology-engineer", "name": "注册计量师", "segments": ["计量法规", "综合知识", "专业实务"]},
+            {"id": "special-equipment-inspection", "name": "特种设备检验、检测人员资格", "segments": ["锅炉", "压力容器", "压力管道", "电梯", "起重机械", "场车"]},
+            {"id": "environmental-impact-assessment-engineer", "name": "环境影响评价工程师", "segments": ["法规", "技术导则", "技术方法", "案例"]},
+            {"id": "certification-personnel", "name": "认证人员职业资格", "segments": ["认证认可基础", "质量管理", "审核实务"]},
+            {"id": "water-quality-inspector", "name": "水利工程质量检测员资格", "segments": ["水利材料", "岩土", "混凝土", "量测", "金属结构"]},
+            {"id": "highway-waterway-test-inspector", "name": "公路水运工程试验检测专业技术人员职业资格", "segments": ["公共基础", "道路工程", "桥梁隧道", "交通工程", "水运材料"]}
+          ]
+        },
+        {
+          "id": "medical-pharmacy-health",
+          "name": "医药、卫生与健康",
+          "banks": [
+            {"id": "physician-qualification", "name": "医生资格", "segments": ["医师", "乡村医生", "人体器官移植医师", "职业病诊断医师"]},
+            {"id": "nurse-practitioner", "name": "护士执业资格", "segments": ["专业实务", "实践能力", "基础护理"]},
+            {"id": "maternal-infant-health-service", "name": "母婴保健技术服务人员资格", "segments": ["婚前保健", "孕产保健", "遗传咨询", "新生儿保健"]},
+            {"id": "licensed-pharmacist", "name": "执业药师", "segments": ["药学专业知识一", "药学专业知识二", "中药学专业知识一", "中药学专业知识二", "药事管理与法规", "综合知识与技能"]},
+            {"id": "health-professional", "name": "卫生专业技术资格", "segments": ["西医类", "中医药类", "护理", "药学", "检验", "影像", "康复"]}
+          ]
+        },
+        {
+          "id": "transport-aviation-marine-nuclear",
+          "name": "交通、航空、船舶与核安全",
+          "banks": [
+            {"id": "registered-surveyor", "name": "注册测绘师", "segments": ["综合能力", "管理与法规", "案例分析"]},
+            {"id": "nuclear-equipment-ndt", "name": "核安全设备无损检验人员资格", "segments": ["民用核安全设备", "军用核安全设备", "无损检测基础"]},
+            {"id": "nuclear-facility-operator", "name": "核设施操纵人员资格", "segments": ["民用核设施", "军用核设施", "运行安全"]},
+            {"id": "registered-nuclear-safety-engineer", "name": "注册核安全工程师", "segments": ["核安全法规", "综合知识", "专业实务"]},
+            {"id": "registered-ship-surveyor", "name": "注册验船师", "segments": ["船舶检验", "渔船检验", "法规"]},
+            {"id": "crew-qualification", "name": "船员资格（含船员、渔业船员）", "segments": ["海船船员", "内河船员", "渔业船员", "安全与应急"]},
+            {"id": "aviation-personnel", "name": "航空人员资格", "segments": ["空勤", "地面", "外国驾驶员", "航空安全员", "民航电信", "航行情报", "气象"]},
+            {"id": "motor-vehicle-testing-repair", "name": "机动车检测维修专业技术人员职业资格", "segments": ["检测诊断", "维修技术", "法规标准"]}
+          ]
+        },
+        {
+          "id": "culture-tourism-news-language-agriculture",
+          "name": "文化、旅游、新闻、语言与农业",
+          "banks": [
+            {"id": "veterinarian", "name": "执业兽医", "segments": ["基础", "预防", "临床", "综合应用"]},
+            {"id": "performance-agent", "name": "演出经纪人员资格", "segments": ["政策法规", "经纪实务", "合同与风险"]},
+            {"id": "tour-guide", "name": "导游资格", "segments": ["政策法规", "导游业务", "全国导游基础", "地方导游基础"]},
+            {"id": "broadcast-announcer-host", "name": "广播电视播音员、主持人资格", "segments": ["综合知识", "广电业务", "播音主持实务"]},
+            {"id": "journalist", "name": "新闻记者职业资格", "segments": ["新闻基础", "新闻法规", "采编规范", "职业道德"]},
+            {"id": "publishing-professional", "name": "出版专业技术人员职业资格", "segments": ["出版基础", "出版实务", "法规与版权"]},
+            {"id": "cultural-relics-protection-engineering", "name": "文物保护工程从业资格", "segments": ["勘察设计", "施工", "监理", "法规"]},
+            {"id": "translation-professional", "name": "翻译专业资格", "segments": ["英语笔译三级", "英语笔译二级", "英语口译三级", "英语口译二级", "小语种笔译", "小语种口译"]}
+          ]
+        },
+        {
+          "id": "it-communication-property-mining",
+          "name": "IT、通信、不动产与矿业",
+          "banks": [
+            {"id": "communication-professional", "name": "通信专业技术人员职业资格", "segments": ["初级综合能力", "中级综合能力", "传输与接入", "互联网技术", "设备环境"]},
+            {"id": "computer-software-qualification", "name": "计算机技术与软件专业技术资格", "segments": ["程序员", "软件设计师", "网络工程师", "数据库系统工程师", "系统集成项目管理", "信息系统项目管理师", "网络规划设计师"]},
+            {"id": "real-estate-registration-agent", "name": "不动产登记代理专业人员职业资格", "segments": ["登记法律", "登记实务", "权籍调查"]},
+            {"id": "mining-right-appraiser", "name": "矿业权评估师", "segments": ["矿业权法律", "评估方法", "地质矿产基础"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skilled-personnel-qualification",
+      "name": "技能人员职业资格",
+      "groups": [
+        {
+          "id": "emergency-security-fire",
+          "name": "安全保护、消防与应急",
+          "banks": [
+            {"id": "welder", "name": "焊工", "segments": ["民用核安全设备焊工", "军用核安全设备焊接人员", "焊接安全基础"]},
+            {"id": "security-protection-service", "name": "安全保护服务人员", "segments": ["保安员", "民航安全检查员"]},
+            {"id": "fire-emergency-rescue", "name": "消防和应急救援人员", "segments": ["消防员", "森林消防员", "应急救援员"]},
+            {"id": "fire-facility-operator", "name": "消防设施操作员", "segments": ["初级", "中级", "高级", "监控方向", "维保方向", "消防法规"]}
+          ]
+        },
+        {
+          "id": "transport-operations",
+          "name": "航空、轨道与道路运输",
+          "banks": [
+            {"id": "aviation-transport-service", "name": "航空运输服务人员", "segments": ["民航乘务员", "机场运行指挥员"]},
+            {"id": "rail-transit-driver", "name": "轨道交通运输服务人员", "segments": ["轨道列车司机", "城市轨道安全", "铁路安全"]},
+            {"id": "dangerous-goods-transport", "name": "危险货物、化学品运输从业人员", "segments": ["道路危货", "放射性物品道路运输", "水路危货"]},
+            {"id": "road-transport-practitioner", "name": "道路运输从业人员", "segments": ["经营性客运驾驶员", "经营性货运驾驶员", "出租汽车驾驶员", "网约车驾驶员"]}
+          ]
+        },
+        {
+          "id": "special-operations-equipment",
+          "name": "特种作业、施工与特种设备",
+          "banks": [
+            {"id": "special-operation-personnel", "name": "特种作业人员", "segments": ["低压电工", "高压电工", "焊接与热切割", "高处作业", "制冷与空调", "煤矿安全", "危化安全", "烟花爆竹安全"]},
+            {"id": "construction-special-operation", "name": "建筑施工特种作业人员", "segments": ["建筑电工", "架子工", "起重信号司索", "塔吊司机", "施工升降机", "高处吊篮"]},
+            {"id": "special-equipment-operator", "name": "特种设备安全管理和作业人员", "segments": ["锅炉", "压力容器", "气瓶", "电梯", "起重机械", "叉车", "客运索道", "大型游乐设施"]}
+          ]
+        },
+        {
+          "id": "sports-agriculture",
+          "name": "体育服务与农业",
+          "banks": [
+            {"id": "fitness-entertainment-service", "name": "健身和娱乐场所服务人员", "segments": ["游泳救生员", "游泳指导", "滑雪指导", "潜水指导", "攀岩指导"]},
+            {"id": "livestock-breeder", "name": "家畜繁殖员", "segments": ["牛繁殖", "猪繁殖", "羊繁殖", "禽繁殖", "遗传育种", "动物防疫"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

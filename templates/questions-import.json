@@ -1,0 +1,20 @@
+[
+  {
+    "type": "单选题",
+    "stem": "填写原创或开放许可题干",
+    "options": [
+      { "id": "A", "text": "选项 A" },
+      { "id": "B", "text": "选项 B" },
+      { "id": "C", "text": "选项 C" },
+      { "id": "D", "text": "选项 D" }
+    ],
+    "correctAnswers": ["A"],
+    "explanation": "填写经过教研复核的解析。",
+    "difficulty": 1,
+    "source": "原创教研记录编号",
+    "section": "第一章 基础知识",
+    "knowledgePoint": "核心概念",
+    "sourceType": "original",
+    "sourceReference": "internal://originality/batch-001"
+  }
+]

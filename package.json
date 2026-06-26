@@ -1,0 +1,17 @@
+{
+  "name": "exam-vault-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@apple/app-store-server-library": "^3.1.0"
+  }
+}

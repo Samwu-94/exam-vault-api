@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>考试宝典内容管理</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <strong>考试宝典</strong>
+        <span>内容管理中心</span>
+      </div>
+      <div class="session">
+        <label for="token">管理员令牌</label>
+        <input id="token" type="password" autocomplete="current-password" />
+        <button id="connect" class="primary">连接</button>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="管理模块">
+      <button data-view="dashboard" class="active">概览</button>
+      <button data-view="licenses">来源证明</button>
+      <button data-view="banks">题库工作台</button>
+      <button data-view="import">批量导入</button>
+    </nav>
+
+    <main>
+      <section id="dashboard" class="view active">
+        <div class="page-title">
+          <div>
+            <h1>内容运营概览</h1>
+            <p>只发布原创题和明确开放许可内容，商业授权题库不进入本平台。</p>
+          </div>
+          <button class="icon-button" id="refresh" title="刷新" aria-label="刷新">↻</button>
+        </div>
+        <div id="metrics" class="metrics"></div>
+        <div class="notice">
+          <strong>发布闸门</strong>
+          <span>原创/开放许可证明 → 题目审核通过 → 题库审核通过 → 发布</span>
+        </div>
+      </section>
+
+      <section id="licenses" class="view">
+        <div class="page-title">
+          <div>
+            <h1>来源证明台账</h1>
+            <p>登记原创批次、开放许可、适用范围与证据文件位置。</p>
+          </div>
+          <button class="primary" data-dialog="license-dialog">新增来源证明</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>权利方</th><th>类型</th><th>编号</th><th>期限</th><th>状态</th><th>范围</th></tr>
+            </thead>
+            <tbody id="license-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="banks" class="view">
+        <div class="page-title">
+          <div>
+            <h1>题库工作台</h1>
+            <p>创建、送审、逐题审核、发布和下架。</p>
+          </div>
+          <button class="primary" data-dialog="bank-dialog">新建题库</button>
+        </div>
+        <div id="bank-list" class="bank-list"></div>
+      </section>
+
+      <section id="import" class="view">
+        <div class="page-title">
+          <div>
+            <h1>题目批量导入</h1>
+            <p>仅允许导入原创题或明确开放许可内容。</p>
+          </div>
+        </div>
+        <div class="form-panel">
+          <label for="import-bank">目标题库</label>
+          <select id="import-bank"></select>
+          <label for="import-json">题目 JSON</label>
+          <textarea id="import-json" rows="18" spellcheck="false"></textarea>
+          <div class="form-actions">
+            <button id="load-example">载入合规模板</button>
+            <button id="import-submit" class="primary">校验并导入</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="license-dialog">
+      <form id="license-form">
+        <h2>新增来源证明</h2>
+        <div class="grid-two">
+          <label>来源主体<input name="partnerName" required /></label>
+          <label>来源类型
+            <select name="licenseType">
+              <option value="original">原创内容</option>
+              <option value="open">开放许可</option>
+            </select>
+          </label>
+          <label>原创批次/开放许可编号<input name="referenceNumber" required /></label>
+          <label>可发布地区<input name="territories" value="CN" required /></label>
+          <label>生效日期<input name="validFrom" type="date" required /></label>
+          <label>到期日期<input name="validUntil" type="date" /></label>
+        </div>
+        <label>适用范围<textarea name="scope" rows="3" required></textarea></label>
+        <label>证明文件 URI<input name="evidenceURI" placeholder="internal://originality/..." required /></label>
+        <label>状态
+          <select name="status"><option value="draft">草稿</option><option value="active">有效</option></select>
+        </label>
+        <div class="form-actions">
+          <button type="button" data-close>取消</button>
+          <button class="primary">保存</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="bank-dialog">
+      <form id="bank-form">
+        <h2>新建题库</h2>
+        <label>标题<input name="title" required /></label>
+        <label>副标题<input name="subtitle" required /></label>
+        <div class="grid-two">
+          <label>考试分类<select name="categoryID" id="bank-category"></select></label>
+          <label>来源证明<select name="licenseID" id="bank-license"></select></label>
+        </div>
+        <label>App Store 产品 ID（可留空自动生成）<input name="appStoreProductID" placeholder="com.examvault.bank.example" /></label>
+        <label>标签（逗号分隔）<input name="tags" /></label>
+        <div class="form-actions">
+          <button type="button" data-close>取消</button>
+          <button class="primary">创建</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,370 @@
+{
+  "version": "2026-06-26",
+  "policy": "metadata-only; no third-party questions or explanations included",
+  "browseModel": {
+    "levels": ["domain", "group", "bank", "segment"],
+    "appLayout": "top-search + domain-tabs + grouped-bank-list",
+    "requiredBankFields": ["domainId", "groupId", "bankId", "level", "region", "policyVersion", "sourceType"],
+    "contentRule": "Only original, public-domain, CC BY, CC BY-SA, CC0, or explicitly licensed content can be published. Free-to-view websites are not sufficient authorization."
+  },
+  "sourceCandidates": {
+    "preferred": ["原创教研", "政府公开法规重新命题", "允许商业使用的开放许可 OER"],
+    "rejected": ["竞品题库", "官方真题", "培训机构题库", "出版社教辅", "来源不明免费资料", "NonCommercial/NC 许可内容"]
+  },
+  "domains": [
+    {
+      "id": "language",
+      "name": "语言与英语",
+      "banks": [
+        {
+          "id": "english-junior",
+          "name": "初中英语",
+          "segments": ["七年级", "八年级", "九年级", "中考词汇", "语法专项", "阅读理解", "完形填空", "写作基础"]
+        },
+        {
+          "id": "english-senior",
+          "name": "高中英语",
+          "segments": ["高一", "高二", "高三", "高考词汇", "语法填空", "阅读理解", "七选五", "完形填空", "应用文写作", "读后续写"]
+        },
+        {
+          "id": "english-college-business",
+          "name": "大学与商务英语",
+          "segments": ["大学英语基础", "学术英语", "商务英语", "外贸英语", "会议表达", "商务邮件", "面试英语"]
+        },
+        {
+          "id": "cet",
+          "name": "大学英语四六级",
+          "segments": ["CET-4 词汇", "CET-4 阅读", "CET-4 翻译", "CET-4 写作", "CET-6 词汇", "CET-6 阅读", "CET-6 翻译", "CET-6 写作"]
+        },
+        {
+          "id": "tem",
+          "name": "英语专业四八级",
+          "segments": ["专四词汇", "专四语法", "专四阅读", "专四写作", "专八词汇", "专八阅读", "专八翻译", "专八写作"]
+        },
+        {
+          "id": "study-abroad-language",
+          "name": "留学语言",
+          "segments": ["IELTS 基础", "IELTS 阅读", "IELTS 写作", "TOEFL 阅读", "TOEFL 写作", "GRE 词汇", "GMAT 语法"]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "学历与升学",
+      "banks": [
+        {
+          "id": "k12-primary",
+          "name": "小学",
+          "segments": ["语文", "数学", "英语", "科学", "奥数基础", "阅读理解"]
+        },
+        {
+          "id": "k12-junior",
+          "name": "初中",
+          "segments": ["语文", "数学", "英语", "物理", "化学", "生物", "历史", "地理", "道德与法治"]
+        },
+        {
+          "id": "gaokao",
+          "name": "高中与高考",
+          "segments": ["语文", "数学", "英语", "物理", "化学", "生物", "历史", "地理", "政治", "综合模拟"]
+        },
+        {
+          "id": "postgraduate",
+          "name": "考研",
+          "segments": ["政治", "英语一", "英语二", "数学一", "数学二", "数学三", "管综", "教育学", "心理学", "计算机", "法律硕士"]
+        },
+        {
+          "id": "university-common",
+          "name": "大学公共课",
+          "segments": ["高等数学", "线性代数", "概率统计", "大学英语", "计算机基础", "毛概", "马原", "近代史", "思修"]
+        }
+      ]
+    },
+    {
+      "id": "civil-service",
+      "name": "公务员与事业单位",
+      "banks": [
+        {
+          "id": "national-civil-service",
+          "name": "公务员国考",
+          "segments": ["行测常识", "言语理解", "数量关系", "判断推理", "资料分析", "申论基础", "申论应用文"]
+        },
+        {
+          "id": "provincial-civil-service",
+          "name": "公务员省考",
+          "segments": ["省考行测", "省考申论", "公安专业科目", "行政执法专项"]
+        },
+        {
+          "id": "public-institution",
+          "name": "事业单位",
+          "segments": ["职测", "综合应用能力", "公共基础知识", "教育岗", "医疗岗", "综合管理岗"]
+        },
+        {
+          "id": "public-sector-interview",
+          "name": "面试",
+          "segments": ["结构化面试", "无领导小组", "综合分析", "人际沟通", "组织管理", "应急应变"]
+        }
+      ]
+    },
+    {
+      "id": "finance-accounting",
+      "name": "财会金融",
+      "banks": [
+        {
+          "id": "accounting-title",
+          "name": "会计职称",
+          "segments": ["初级会计实务", "经济法基础", "中级会计实务", "财务管理", "经济法", "高级会计实务"]
+        },
+        {
+          "id": "cpa",
+          "name": "注册会计师",
+          "segments": ["会计", "审计", "财务成本管理", "税法", "经济法", "公司战略与风险管理"]
+        },
+        {
+          "id": "tax-agent",
+          "name": "税务师",
+          "segments": ["税法一", "税法二", "涉税服务实务", "涉税服务相关法律", "财务与会计"]
+        },
+        {
+          "id": "finance-practitioner",
+          "name": "金融从业",
+          "segments": ["证券从业", "基金从业", "期货从业", "银行从业", "保险从业"]
+        },
+        {
+          "id": "finance-job",
+          "name": "财务岗位",
+          "segments": ["出纳", "成本会计", "总账会计", "财务分析", "预算管理", "内部控制"]
+        }
+      ]
+    },
+    {
+      "id": "medical-health",
+      "name": "医药卫生",
+      "banks": [
+        {
+          "id": "physician",
+          "name": "医师",
+          "segments": ["临床执业医师", "临床助理医师", "中医执业医师", "口腔执业医师", "公卫执业医师"]
+        },
+        {
+          "id": "nursing",
+          "name": "护理",
+          "segments": ["护士资格", "初级护师", "主管护师", "护理三基", "护理管理"]
+        },
+        {
+          "id": "pharmacy",
+          "name": "药学",
+          "segments": ["执业药师中药", "执业药师西药", "药学基础", "药事管理"]
+        },
+        {
+          "id": "medical-technician",
+          "name": "医技",
+          "segments": ["检验技师", "影像技师", "康复治疗", "营养师", "健康管理师"]
+        }
+      ]
+    },
+    {
+      "id": "construction-safety",
+      "name": "建筑工程与安全",
+      "banks": [
+        {
+          "id": "constructor",
+          "name": "建造师",
+          "segments": ["一级建造师法规", "一级建造师管理", "一级建造师经济", "建筑工程", "市政工程", "机电工程", "二级建造师法规", "二级建造师管理"]
+        },
+        {
+          "id": "cost-supervision",
+          "name": "造价与监理",
+          "segments": ["一级造价工程师", "二级造价工程师", "监理工程师", "咨询工程师"]
+        },
+        {
+          "id": "safety-fire",
+          "name": "安全与消防",
+          "segments": ["注册安全工程师", "消防设施操作员", "一级消防工程师", "安全员 A", "安全员 B", "安全员 C"]
+        },
+        {
+          "id": "construction-job",
+          "name": "施工岗位",
+          "segments": ["施工员", "质量员", "资料员", "材料员", "机械员", "劳务员", "标准员"]
+        }
+      ]
+    },
+    {
+      "id": "law-admin",
+      "name": "法律与行政",
+      "banks": [
+        {
+          "id": "legal-qualification",
+          "name": "法律职业资格",
+          "segments": ["法考客观题", "法考主观题", "民法", "刑法", "行政法", "商经法", "民诉", "刑诉", "理论法"]
+        },
+        {
+          "id": "legal-job",
+          "name": "法务岗位",
+          "segments": ["企业法务", "合同管理", "劳动法合规", "知识产权基础"]
+        },
+        {
+          "id": "admin-secretary",
+          "name": "行政文秘",
+          "segments": ["公文写作", "档案管理", "行政管理", "办公室实务"]
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "name": "教师与教育",
+      "banks": [
+        {
+          "id": "teacher-qualification",
+          "name": "教师资格",
+          "segments": ["幼儿综合素质", "幼儿保教知识", "小学综合素质", "小学教育教学知识", "中学综合素质", "中学教育知识"]
+        },
+        {
+          "id": "teacher-subject",
+          "name": "学科教师",
+          "segments": ["语文", "数学", "英语", "物理", "化学", "生物", "历史", "地理", "政治", "音乐", "美术", "体育"]
+        },
+        {
+          "id": "teacher-recruitment",
+          "name": "教招与特岗",
+          "segments": ["教育综合知识", "学科专业知识", "教师招聘面试", "说课试讲"]
+        },
+        {
+          "id": "mandarin",
+          "name": "普通话",
+          "segments": ["二级乙等", "二级甲等", "一级乙等", "朗读短文", "命题说话"]
+        }
+      ]
+    },
+    {
+      "id": "it-digital",
+      "name": "IT 与数字技能",
+      "banks": [
+        {
+          "id": "ruankao",
+          "name": "软考",
+          "segments": ["程序员", "网络管理员", "软件设计师", "网络工程师", "数据库系统工程师", "系统集成项目管理", "信息系统项目管理师"]
+        },
+        {
+          "id": "programming-basic",
+          "name": "编程基础",
+          "segments": ["Python", "Java", "JavaScript", "SQL", "数据结构", "算法基础"]
+        },
+        {
+          "id": "data-job",
+          "name": "数据岗位",
+          "segments": ["Excel", "数据分析", "BI", "统计基础", "数据库基础"]
+        },
+        {
+          "id": "ops-security",
+          "name": "安全与运维",
+          "segments": ["网络安全基础", "Linux 运维", "云计算基础", "信息安全管理"]
+        }
+      ]
+    },
+    {
+      "id": "driving-transport",
+      "name": "驾驶与交通",
+      "banks": [
+        {
+          "id": "car-driving",
+          "name": "小车驾照",
+          "segments": ["C1 科目一", "C1 科目四", "C2 科目一", "C2 科目四"]
+        },
+        {
+          "id": "motorcycle-driving",
+          "name": "摩托车",
+          "segments": ["D 科目一", "D 科目四", "E 科目一", "E 科目四", "F 科目一", "F 科目四"]
+        },
+        {
+          "id": "transport-practitioner",
+          "name": "货运客运",
+          "segments": ["货运从业", "客运从业", "出租车网约车", "危货运输"]
+        }
+      ]
+    },
+    {
+      "id": "skilled-job",
+      "name": "技能岗位与蓝领证书",
+      "banks": [
+        {
+          "id": "electric-welding",
+          "name": "电工焊工",
+          "segments": ["低压电工", "高压电工", "熔化焊接", "压力焊", "钎焊"]
+        },
+        {
+          "id": "equipment-operation",
+          "name": "设备操作",
+          "segments": ["叉车", "起重机", "锅炉", "压力容器", "电梯安全"]
+        },
+        {
+          "id": "production-manufacturing",
+          "name": "生产制造",
+          "segments": ["质量检验", "设备点检", "班组长", "安全生产"]
+        }
+      ]
+    },
+    {
+      "id": "hr-psychology-social",
+      "name": "人力资源、心理与社工",
+      "banks": [
+        {
+          "id": "human-resource",
+          "name": "人力资源",
+          "segments": ["四级", "三级", "二级", "一级", "人事专员", "薪酬绩效", "劳动关系"]
+        },
+        {
+          "id": "psychology",
+          "name": "心理咨询",
+          "segments": ["心理学基础", "咨询技能", "发展心理", "社会心理"]
+        },
+        {
+          "id": "social-worker",
+          "name": "社会工作",
+          "segments": ["初级综合能力", "初级实务", "中级综合能力", "中级法规与政策"]
+        }
+      ]
+    },
+    {
+      "id": "service-tourism",
+      "name": "旅游、服务与生活职业",
+      "banks": [
+        {
+          "id": "tour-guide",
+          "name": "导游",
+          "segments": ["全国导游基础", "地方导游基础", "政策法规", "导游业务"]
+        },
+        {
+          "id": "hotel-catering",
+          "name": "酒店餐饮",
+          "segments": ["前厅服务", "客房服务", "餐饮服务", "食品安全"]
+        },
+        {
+          "id": "ecommerce-service",
+          "name": "电商客服",
+          "segments": ["平台规则", "客户沟通", "售后处理", "直播运营基础"]
+        }
+      ]
+    },
+    {
+      "id": "agriculture-environment-energy",
+      "name": "农业、环保与能源",
+      "banks": [
+        {
+          "id": "agriculture-skill",
+          "name": "农业技能",
+          "segments": ["农产品质量安全", "畜牧兽医基础", "农机安全"]
+        },
+        {
+          "id": "environment",
+          "name": "环保",
+          "segments": ["环境影响评价", "环保设施运行", "固废处理", "污水处理"]
+        },
+        {
+          "id": "energy",
+          "name": "能源",
+          "segments": ["光伏运维", "储能安全", "燃气安全", "电力安全"]
+        }
+      ]
+    }
+  ]
+}
